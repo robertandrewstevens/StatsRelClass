@@ -1,7 +1,7 @@
 Module 3: Graphics
 ================
 Robert A. Stevens
-2025-11-10
+2025-11-22
 
 **Typical Six Sigma Phase:**
 
@@ -30,7 +30,7 @@ Robert A. Stevens
 
 ## Homework
 
-### Textbook:
+### Textbook
 
 3.6 Simple Graphic Presentations
 
@@ -78,7 +78,7 @@ Robert A. Stevens
 
 23.2 Scatter Plot (Dispersion Graph)
 
-### Web Links:
+### Web Links
 
 NIST/SEMATECH e-Handbook of Statistical Methods Chapter 1: Explore
 
@@ -92,7 +92,7 @@ Tufte’s Website: The Work of Edward Tufte and Graphics Press
 
 <http://www.edwardtufte.com/>
 
-### Problems:
+### Problems
 
 Read handout “Statistical Rules of Thumb”.
 
@@ -109,7 +109,7 @@ by Edward R. Tufte, *The Visual Display of Quantitative Information*
 
 Excellence in statistical graphics consists of complex ideas
 communicated with clarity, precision, and efficiency. Graphical displays
-should
+should:
 
 - show the data
 
@@ -136,14 +136,14 @@ should
 
 <img src="poster_OrigMinard.gif" style="width:100.0%" />
 
+Source: <http://www.edwardtufte.com/tufte/posters>
+
 Probably the best statistical graphic ever drawn, this map by Charles
 Joseph Minard portrays the losses suffered by Napoleon’s army in the
 Russian campaign of 1812. Beginning at the Polish-Russian border, the
 thick band shows the size of the army at each position. The path of
 Napoleon’s retreat from Moscow in the bitterly cold winter is depicted
 by the dark lower band, which is tied to temperature and time scales.
-
-<http://www.edwardtufte.com/tufte/posters>
 
 **Pareto Principle:** “The 80/20 Rule means that in anything a few (20
 percent) are vital and many (80 percent) are trivial. In Pareto’s case
@@ -152,6 +152,7 @@ Juran’s initial work he identified 20 percent of the defects causing 80
 percent of the problems… You can apply the 80/20 Rule to almost
 anything, from the science of management to the physical world.”
 
+Source:
 <http://management.about.com/cs/generalmanagement/a/Pareto081202.htm>
 
 **Multi-vari Studies**
@@ -168,7 +169,9 @@ anything, from the science of management to the physical world.”
 
 - Data is collected for a short period of time in a nonrandom fashion
   and analyzed to determine how the process is running in its natural
-  state - a quick snapshot of the process
+  state
+
+  - a quick snapshot of the process
 
 - Identifies inherent process capabilities and a first look of the
   process stability over time
@@ -188,7 +191,9 @@ anything, from the science of management to the physical world.”
 
 **Multi-vari Summary**
 
-- Always study the data in its natural state - non-random fashion
+- Always study the data in its natural state
+
+  - non-random fashion
 
 - Assess the variation that occurs within a piece, piece-to-piece and
   time-to-time
@@ -218,13 +223,13 @@ was already processed and analyzed in Module 2 - if you saved it.\]
 
 3\. **Bivariate Graphics:** Create a scatter plot for the data located
 “Module03 Graphics.xls” tab “Table 8-10 Paired Data”. This is from
-Practical Statistical Tools for the Reliability Engineer, page 81.
+*Practical Statistical Tools for the Reliability Engineer*, page 81.
 
 4\. **Multivariate Graphics:** The data in
 “Module02_Basic_Statistics.xls” tab “TAB4-1” contain the weights of 10
 silicon wafers measured by 3 operators. Create a chart which
 simultaneously shows which wafers have the highest average variation and
-which operators have the highest average variation.\[This data was
+which operators have the highest average variation. \[This data was
 already processed and analyzed in Module 2 - if you saved it.\]
 
 5\. **Pareto Charts:** Using the data in tab “Op Interface Switch” in

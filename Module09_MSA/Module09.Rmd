@@ -1,15 +1,19 @@
 ---
 title: "Module 9:  Measurement Systems Analysis (MSA)"
-author: "Robert A. Stevens, robertandrewstevens@gmail.com"
-date: "December 8, 2014"
-output: pdf_document
+author: "Robert A. Stevens"
+date: "`r Sys.Date()`"
+output: github_document
 ---
 
-**Typical Six Sigma Phase:**  Measure
+**Typical Six Sigma Phase:** Measure
 
-**Six Sigma Green Belt Body of Knowledge Subtopic:**  Measurement system analysis
+**Six Sigma Green Belt Body of Knowledge Subtopic:**
 
-**Six Sigma Green Belt Body of Knowledge Description:**  Calculate, analyze, and interpret measurement system capability using repeatability and reproducibility (GR&R), measurement correlation, bias, linearity, percent agreement, and precision/tolerance (P/T).
+- Measurement system analysis
+
+**Six Sigma Green Belt Body of Knowledge Description:**
+
+- Calculate, analyze, and interpret measurement system capability using repeatability and reproducibility (GR&R), measurement correlation, bias, linearity, percent agreement, and precision/tolerance (P/T)
 
 # Homework
 
@@ -21,25 +25,39 @@ Review **Measurement Systems Analysis Notes** after the **Exercises** below.
 
 Complete **Exercises** below.
 
-## Textbook:
+## Textbook
 
-3.13  Example 3.3:  Experimentation Trap – Measurement Error and Other Sources of Variability  
-12	Measurement Systems Analysis [Introduction only]  
-12.1	MSA Philosophy  
-12.2	Variability Sources in a 30,000-foot Level Metric  
-12.3	S4/IEE Application Examples:  MSA  
-12.4	Terminology  
-12.5	Gage R&R Considerations  
-12.6	Gage R&R Relationships  
-12.7	Additional Ways to Express Gage R&R Relationships  
-12.8	Preparation for a Measurement System Study  
-12.9	Example 12.1:  Gage R&R  
-12.10	Linearity  
-12.11	Example 12.2:  Linearity  
-12.16	A 5-Step Measurement Improvement Process  
-12.17	Example 12.5:  A 5-Step Measurement Improvement Process  
+3.13 Example 3.3: Experimentation Trap – Measurement Error and Other Sources of Variability
 
-## Web Links:
+12 Measurement Systems Analysis [Introduction only]
+
+12.1 MSA Philosophy
+
+12.2 Variability Sources in a 30,000-foot Level Metric
+
+12.3 S4/IEE Application Examples: MSA
+
+12.4 Terminology
+
+12.5 Gage R&R Considerations
+
+12.6 Gage R&R Relationships
+
+12.7 Additional Ways to Express Gage R&R Relationships
+
+12.8 Preparation for a Measurement System Study
+
+12.9 Example 12.1: Gage R&R
+
+12.10 Linearity
+
+12.11 Example 12.2: Linearity
+
+12.16 A 5-Step Measurement Improvement Process
+
+12.17 Example 12.5: A 5-Step Measurement Improvement Process
+
+## Web Links
 
 Process Analysis:  Gage Repeatability and Reproducibility
 
@@ -49,13 +67,13 @@ NIST/SEMATECH e-Handbook of Statistical Methods Chapter 2:  Measure
 
 http://www.itl.nist.gov/div898/handbook/
 
-## Exercises:
+## Exercises
 
-**Gage R&R:**  “Module02 Basic Statistics.xls” tab “TAB4-1” contains the weights of 10 silicon wafers measured by 3 operators.  Is the measurement system adequate in terms of R&R?  [This data was already processed and analyzed in Module 2 – if you saved it.]
+**Gage R&R:** "Module02 Basic Statistics.xls" tab "TAB4-1" contains the weights of 10 silicon wafers measured by 3 operators. Is the measurement system adequate in terms of R&R? [This data was already processed and analyzed in Module 2 – if you saved it.]
 
-**Gage Linearity:**  “Module06 MSA.xls” tab “Linearity Exercise 1” contains the results of a gage linearity study.  Analyze the gage’s linearity and bias using Statistica’s Gage Linearity tool with Process Variation = 0.25.  What can you conclude?
+**Gage Linearity:** "Module06 MSA.xls" tab "Linearity Exercise 1" contains the results of a gage linearity study. Analyze the gage's linearity and bias using Statistica's Gage Linearity tool with Process Variation = 0.25. What can you conclude?
 
-**Gage Linearity:**  An industrial thermometer manufacturer uses 2 thermometers with an NIST traceable thermometer to measure an oven’s temperature from -40 C to 200 C.  “Module06 MSA.xls” tab “Linearity Exercise 2” contains the results of their gage linearity study.  Complete a linearity analysis for each using Process Variation = 10.  Which is better?
+**Gage Linearity:** An industrial thermometer manufacturer uses 2 thermometers with an NIST traceable thermometer to measure an oven's temperature from -40 C to 200 C. "Module06 MSA.xls" tab "Linearity Exercise 2" contains the results of their gage linearity study. Complete a linearity analysis for each using Process Variation = 10. Which is better?
 
 ## Measurement Systems Analysis Notes
 
@@ -108,13 +126,15 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Measurement Systems Analysis
 
-- Determine if the measurement system is adequate to measure part-to-part variability in the process,  a.k.a. Gauge Repeatability & Reproducibility
+- Determine if the measurement system is adequate to measure part-to-part variability in the process
+    + a.k.a. Gauge Repeatability & Reproducibility
 
-- PPAP Section 4.11.4:  “Evidence is required that appropriate statistical studies have been conducted to analyze the variation…”
+- PPAP Section 4.11.4: "Evidence is required that appropriate statistical studies have been conducted to analyze the variation..."
 
 #### The Science of Measurement
 
-- “I often say that when you measure what you are speaking about and express it in numbers, you know something about it” - Lord Kelvin
+- "I often say that when you measure what you are speaking about and express it in numbers, you know something about it"
+    + Lord Kelvin
 
 - He clearly stressed that little progress is possible in any field of investigation without the ability to measure
 
@@ -122,7 +142,8 @@ http://www.itl.nist.gov/div898/handbook/
 
 - The foundation of a experiment is measurement
 
-- “Any technique can be useful if its limitations are understood and observed” - W. Edwards Deming
+- "Any technique can be useful if its limitations are understood and observed"
+    + W. Edwards Deming
 
 #### Ideal Measurement Systems
 
@@ -130,9 +151,9 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Resolution is no greater than one-tenth of the smaller of either the process variability or the specification limits
 
-- Variation must be “small” compared with process variability or specifications
+- Variation must be "small" compared with process variability or specifications
 
-- Statistical stability:  Variation is due to common causes, not special causes
+- Statistical stability: Variation is due to common causes, not special causes
 
 #### Knowledge to Be Obtained
 
@@ -152,7 +173,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 - How do we improve the measurement system?
 
-- Caution:  The results of MSA should not be used to predict future performance of the measurement system
+- Caution: The results of MSA should not be used to predict future performance of the measurement system
 
 #### MSA Applications
 
@@ -170,17 +191,20 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Used for problem solving
     + Evaluate gage suspected of being bad
-    + Only “common cause” variation is detected on control chart
+    + Only "common cause" variation is detected on control chart
 
 #### Measurement
 
-- The assignment of numbers to material things to represent the relationships among them with respect to particular propertie - C. Eisenhart (1963)
+- The assignment of numbers to material things to represent the relationships among them with respect to particular propertie
+    + C. Eisenhart (1963)
 
-- Think of measurement as a process - All processes have variation
+- Think of measurement as a process
+    + All processes have variation
 
 #### Measurement Systems
 
-- Represent a sub-processes within processes - They are subject to variation
+- Represent a sub-processes within processes
+    + They are subject to variation
 
 - What could be the source of variation?
 
@@ -200,7 +224,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Measurement System Errors
 
-- *Accuracy* describes the difference between the measurement and the part’s actual value
+- *Accuracy* describes the difference between the measurement and the part's actual value
 
 - *Precision* describes the variation you see when you measure the same part repeatedly with the same device
 
@@ -218,18 +242,18 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Measurement Error Math Model
 
-- Location:  Measurement System Bias determined through “Accuracy study”
+- Location: Measurement System Bias determined through "Accuracy study"
 
-- Spread:  Measurement System Variability determined through “R&R Study”
+- Spread: Measurement System Variability determined through "R&R Study"
 
 #### Terminology
 
-- Location related terms:  Accuracy
+- Location related terms: Accuracy
     + Bias
     + Linearity
     + Stability (drift)
 
-- Spread related terms:  Precision
+- Spread related terms: Precision
     + Repeatability
     + Reproducibility
 
@@ -238,27 +262,28 @@ http://www.itl.nist.gov/div898/handbook/
 #### Bias Definition
 
 - The difference between the observed average of measurements and the reference value
-    + Compare gage readings against a reference standard
+    + Compare gauge readings against a reference standard
 
-- Bias is often referred to as “accuracy,” but that can cause confusion
+- Bias is often referred to as "accuracy", but that can cause confusion
 
 #### Reference Value
 
 - Value that serves as an agreed-upon reference for the measured values
 
-- Can be determined by averaging several measurements with a higher level of measuring equipment e.g., metrology lab or layout equipment
+- Can be determined by averaging several measurements with a higher level of measuring equipment
+    + e.g., metrology lab or layout equipment
 
 #### Determining Gage Bias
 
-- To determine the measurement system’s bias at a specific location in the process range, it is necessary to obtain an accepted reference value of a part
+- To determine the measurement system's bias at a specific location in the process range, it is necessary to obtain an accepted reference value of a part
     + Usually done with tool room or layout inspection equipment
-    + Derived from these readings to be compared later with the appraiser’s observed averages from a Gage R&R study
+    + Derived from these readings to be compared later with the appraiser's observed averages from a Gage R&R study
 
 - If it is not possible to measure all the sample parts in this manner, then
     + Measure one of the sample parts precisely on tool room or layout inspection equipment
     + Have one appraiser measure the same parts a minimum of 10 times, using the gage being evaluated
     + Calculate the average of the readings
-    + The difference between the reference value and the observed average represents the measurement system’s bias
+    + The difference between the reference value and the observed average represents the measurement system's bias
 
 #### Example
 
@@ -266,7 +291,8 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Take the same parts and measure them with a micrometer (resolution 0.001) and calculate the average
 
-- Compare the two averages - The difference is the bias of the caliper
+- Compare the two averages
+    + The difference is the bias of the caliper
 
 #### Bias Acceptance Criteria
 
@@ -294,11 +320,11 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Measured Value (y) = True Value (x) + Measurement Error (e)
 
-- Is the Measurement Error (e) consistent (i.e. linear)?
+- Is the Measurement Error (e) consistent (i.e., linear)?
 
 #### Linearity
 
-- Difference between the bias values through the expected operating range of the gage
+- Difference between the bias values through the expected operating range of the gauge
 
 - Determined by a regression line between the reference values and bias
 
@@ -306,7 +332,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 - There is no acceptance criteria in the AIAG MSA manual
 
-- The linear relationship is measured by the R^2^
+- The linear relationship is measured by the R^2
 
 - Linearity is determined by the slope of the line of the best fit
 
@@ -320,15 +346,15 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Calculations
 
-- Model:  y = ax + b
+- Model:  y = a * x + b
 
-- Bias = ax + b
+- Bias = a * x + b
 
-- Linearity = |slope|*process variation
+- Linearity = |slope| * process variation
 
-- %Linearity = 100[linearity/process variation] = 100|slope|
+- %Linearity = 100 * [linearity / (process variation)] = 100 * |slope|
 
-- Goodness of Fit (R^2^) = 1 - SS(Error)/SS(Total)
+- Goodness of Fit (R^2) = 1 - SS(Error) / SS(Total)
 
 #### Linearity and Bias Example
 
@@ -340,7 +366,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 - A Gage R&R Study using ANOVA was performed to get the process variation = 14.1941
 
-- See “gagelin.xls”
+- See "gagelin.xls"
 
 - For this gage,
     + Linearity is 13% of the overall process variation
@@ -368,9 +394,9 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Operator A was always very careful to ensure that his test instrument was calibrated
 
-- Every hour he regularly measured and recorded the reading for a part which was known as a “reference standard”
+- Every hour he regularly measured and recorded the reading for a part which was known as a "reference standard"
 
-- If this reading was not equal to the “accepted value” for the reference standard, he would adjust his instrument to compensate for the difference between his measured value and the accepted value
+- If this reading was not equal to the "accepted value" for the reference standard, he would adjust his instrument to compensate for the difference between his measured value and the accepted value
 
 - Because of this hourly re-calibration of his instrument, Operator A was thought to be a committed, improvement-oriented employee
 
@@ -389,7 +415,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Otherwise, he would proceed using the instrument without any adjustments
 
-#### A Tale of Two Operators:  Comparision
+#### A Tale of Two Operators: Comparision
 
 - Operators A and B continued with their different calibration approaches for several months
 
@@ -399,7 +425,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Since both operators had recorded the test values for the reference standard, he simply created two histograms of these values, as shown on the right
     + Repeated measurements of a single reference part
-    + The scale shows the deviations from the “accepted value” for the reference standard
+    + The scale shows the deviations from the "accepted value" for the reference standard
 
 - Based on this study, the supervisor initiated a new calibration methodology
 
@@ -485,7 +511,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Main Question to Ask
 
-- Before you make the final suggestion of the MSA study, ask “*Do the parts used in the MSA study properly reflect the product variation?*”
+- Before you make the final suggestion of the MSA study, ask "*Do the parts used in the MSA study properly reflect the product variation?*"
     + If yes, the information will be accurate
     + If no, the study will be flawed
 
@@ -499,14 +525,14 @@ http://www.itl.nist.gov/div898/handbook/
 - Number of samples
     + Select enough samples so that (# samples) * (# operators) > 15
     + If not practical or possible, choose number of trials so that:
-        - if S x O < 4, trials = 6
-        - if S x O < 5, trials = 5
-        - if S x O < 8, trials = 4
-        - if S x O < 15, trials = 3
+        - if S * O < 4, trials = 6
+        - if S * O < 5, trials = 5
+        - if S * O < 8, trials = 4
+        - if S * O < 15, trials = 3
 
 #### Types of Gage R&R Studies
 
-- Variable Gage R&R:  Units of measure, e.g. Newton, ft, in
+- Variable Gage R&R: Units of measure, e.g., Newton, ft, in
 
 - Attribute Gage R&R:
     + Pass / Fail
@@ -514,7 +540,7 @@ http://www.itl.nist.gov/div898/handbook/
     + Subjective (cosmetic defects)
     + Feel, visual
 
-- Destructive Gage R&R:  Part can only be measured once
+- Destructive Gage R&R: Part can only be measured once
 
 ### Variable Gage R&R
 
@@ -526,33 +552,34 @@ http://www.itl.nist.gov/div898/handbook/
 
 ### Gage R&R Calculations
 
-- EV = Equipment Variation = Repeatability = 5.15*SigmaG
+- EV = Equipment Variation = Repeatability = 5.15 * SigmaG
 
-- AV = Appraiser Variation = Reproducibility = 5.15*SigmaO
+- AV = Appraiser Variation = Reproducibility = 5.15 * SigmaO
 
 - 5.15 was developed empirically to approximate 99% of the normal distribution variation
 
-- R&R = Repeatability & Reproducibility = sqrt(EV^2^ + AV^2^)
+- R&R = Repeatability & Reproducibility = sqrt(EV^2 + AV^2)
 
-- TV = Total Variation of PV and R&R = Sigmat = sqrt(R&R^2^ + PV^2^) = 5.15[Process Variation/6], if known
+- TV = Total Variation of PV and R&R = Sigmat = sqrt(R&R^2 + PV^2) = 5.15 * [Process Variation/6], if known
 
-- PV = Part-to-Part Variation = 5.15*Sigmap = sqrt(TV^2^ - R&R^2^), if known
+- PV = Part-to-Part Variation = 5.15 * Sigmap = sqrt(TV^2 - R&R^2), if known
 
-- %EV = 100*[EV/TV]
+- %EV = 100 * (EV/TV)
 
-- %AV = 100*[AV/TV]
+- %AV = 100 * (AV/TV)
 
-- %R&R = 100*[R&R/TV]
+- %R&R = 100 * (R&R/TV)
 
-- %PV = 100*[PV/TV]
+- %PV = 100 * (PV/TV)
 
 #### %R&R Acceptability Criteria
 
-- %R&R < 10%:  Acceptable measurement system
+- %R&R < 10%: Acceptable measurement system
 
-- 10% <= %R&R <= 30%:  May be acceptable based upon importance of application, cost of measurement device, cost of repair, etc.
+- 10% <= %R&R <= 30%: May be acceptable based upon importance of application, cost of measurement device, cost of repair, etc.
 
-- %R&R > 30%:  Considered not acceptable - Every effort should be made to improve the measurement system
+- %R&R > 30%: Considered not acceptable
+    + Every effort should be made to improve the measurement system
 
 #### Control Charts
 
@@ -577,7 +604,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Interaction Plot
 
-- Oper*Part Interaction
+- Oper * Part Interaction
     + Average part measurements from each operator
     + Measurements different but not consistently higher or lower
     + If one operator measures consistently higher than other, the line will parallel, but separated
@@ -587,7 +614,7 @@ http://www.itl.nist.gov/div898/handbook/
 - Equivalent to a main effects plot
 
 - Determine whether one operator consistently measures higher than another
-    + Or whether the overall variability between operators’ individual measurements across parts is different
+    + Or whether the overall variability between operators' individual measurements across parts is different
 
 - If one operator measures consistently higher, the average will be shifted up and the red line will not be straight horizontal
 
@@ -610,14 +637,14 @@ http://www.itl.nist.gov/div898/handbook/
 - Low variation due to the measuring system is shown in the following patterns:
     + Small average range on the R-bar chart
     + Narrow control limits on the X-bar chart
-    + Overlaid lines on the Oper*Part graph
+    + Overlaid lines on the Oper * Part graph
     + A straight horizontal line on the By Oper graph
     + Very similar individual measurement for each part across all operators on the By Part graph
 
 #### Measurement System Discrimination
 
 - Smallest measurement should be at most one-tenth of the total process capability (6Sigma) or tolerance
-    + i.e. Min(X) < Tolerance/10
+    + i.e. Min(X) < Tolerance / 10
 
 - Part-to-Part variation must be greater than the smallest unit of measure
 
@@ -627,7 +654,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### Number of Distinct Categories (NDC)
 
-- Part standard deviation divided by the total gage R&R standard deviation times 1.41 = 1.41(PV/R&R) 
+- Part standard deviation divided by the total gage R&R standard deviation times 1.41 = 1.41 * (PV / R&R) 
 
 - Also known as Effective Resolution
 
@@ -641,7 +668,7 @@ http://www.itl.nist.gov/div898/handbook/
         - The loss function is flat over the expected process variation
         - The main source(s) of process variation causes a mean shift
 
-- If  2 <= NDC <= 4
+- If 2 <= NDC <= 4
     + Generally unacceptable for estimating process parameters and indices
     + Only provides coarse estimates
     + Can produce insensitive variables control charts
@@ -651,9 +678,9 @@ http://www.itl.nist.gov/div898/handbook/
 
 #### SPC Based Gage R&R
 
-- Repeatability:  Based on the average range of all measurements for each part = SigmaG = R-bar/d2
+- Repeatability: Based on the average range of all measurements for each part = SigmaG = R-bar / d2
 
-- Reproducibility:    Based on the range of the average of all measurements for each operator = SigmaO = R-bar/d2
+- Reproducibility: Based on the range of the average of all measurements for each operator = SigmaO = R-bar / d2
 
 - d2 is determined by number of trials and number of parts times the number of appraisers
 
@@ -661,13 +688,13 @@ http://www.itl.nist.gov/div898/handbook/
 
 - 10 parts were selected that represent the expected range of the process variation
 
-- 3 operators measured the 10 parts in random order - 2 times per part
+- 3 operators measured the 10 parts in random order, 2 times per part
 
-- See “gageaiag.xls”
+- See "gageaiag.xls"
 
-- Statistica Analysis:  Statistics > Industrial Statistics & Six Sigma > Process Analysis > Gage repeatability & reproducibility > Range Method > Options:  Process Tolerance = 0.4
+- Statistica Analysis:  Statistics > Industrial Statistics & Six Sigma > Process Analysis > Gage repeatability & reproducibility > Range Method > Options: Process Tolerance = 0.4
 
-- The measurement system variation from X-bar/R = 0.0021
+- The measurement system variation from X-bar / R = 0.0021
 
 - Measurement system variation contributes little to the overall observed variation
     + Part-To-Part contributes 93.7%
@@ -679,7 +706,7 @@ http://www.itl.nist.gov/div898/handbook/
 #### ANOVA Based Gage R&R
 
 - Balanced 2-factor factorial design with random factors
-    + “Parts”, “Operators” and “Operator*Part”
+    + "Parts", "Operators" and "Operator*Part"
 
 - The ANOVA method is more accurate than the SPC Method
     + ANOVA considers the Operator*Part interaction
@@ -693,7 +720,7 @@ http://www.itl.nist.gov/div898/handbook/
 - Consider the three factors:  Part (P), Operator (O), Trial (T)
 
 - We can use ANOVA to estimate the variance components for the following model:
-    + y = Mean + P + O + P*O + Error
+    + y = Mean + P + O + P * O + Error
 
 - The ANOVA model in terms of GR&R:
 
@@ -711,7 +738,7 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Same data as SPC Method Example
 
-- Statistica Analysis:  Statistics > Industrial Statistics & Six Sigma > Process Analysis > Gage repeatability & reproducibility > ANOVA > Options:  Process Tolerance = 0.4
+- Statistica Analysis:  Statistics > Industrial Statistics & Six Sigma > Process Analysis > Gage repeatability & reproducibility > ANOVA > Options: Process Tolerance = 0.4
 
 - The measurement system variation from X-bar/R (0.0021) is much smaller than what was found with ANOVA (0.0044)
     + Significant Operator by Part interaction
@@ -736,17 +763,17 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Attribute inspection:
     + Classifies a unit as either Conforming or Nonconforming
-    + Counts the number of “non-conformities” per inspection unit
+    + Counts the number of "non-conformities" per inspection unit
 
-- A “perfect” attribute measurement process would:
+- A "perfect" attribute measurement process would:
     + Correctly classify every unit as Conforming or Nonconforming
-    + Always produce a correct count of a unit’s non-conformities
+    + Always produce a correct count of a unit's non-conformities
 
 #### Attribute Measurement Processes
 
 - Some attribute inspections require little judgment - The correct answer is obvious
-    + Example:  Destructive test results - “It broke” or “It did not break”
-    + Example: “It fits” or “It does not fit”
+    + Example:  Destructive test results - "It broke" or "It did not break"
+    + Example: "It fits" or "It does not fit"
 
 - More often, it is extremely subjective:
     + Especially in nondestructive testing/evaluation
@@ -784,13 +811,13 @@ http://www.itl.nist.gov/div898/handbook/
 
 - Two or three appraisers independently measure each part twice (in random order)
 
-- Use the “MSC_attr.xls” spreadsheet to record the data and calculate the score
+- Use the "MSC_attr.xls" spreadsheet to record the data and calculate the score
 
-- An acceptable “Effectiveness” score is 100%
+- An acceptable "Effectiveness" score is 100%
 
 - Interpret the results and take appropriate action
 
-#### “MSC_Attr.xls”
+#### "MSC_Attr.xls"
 
 - Screen % Effective Score is a % error against known population of deemed good by local experts
     + 100% is the target for screen effectiveness
@@ -821,8 +848,8 @@ http://www.itl.nist.gov/div898/handbook/
 #### Reducing Variation with Multiple Readings
 
 - If variation of the present measurement system is not acceptable
-    + Redesign gage or
-    + Buy a new gage
+    + Redesign gauge or
+    + Buy a new gauge
 
 - If the cost is an issue, you can reduce the Gage R&R by taking multiple statistically independent measurement readings
 
@@ -850,17 +877,17 @@ http://www.itl.nist.gov/div898/handbook/
 - Determine the number of multiple readings required to meet the desired 20% criteria
 
 - Steps
-    + 31%/0.25 = 20%/X
+    + 31% / 0.25 = 20% / X
     + X = 0.129, which would have an equivalent 5.15 spread
-    + (5.15)(SigmaXbar^2) = (5.15)(Sigma)^2/n
-    + 0.129 = 0.25/sqrt(n)
+    + 5.15 * (SigmaXbar^2) = 5.15 * Sigma)^2 / n
+    + 0.129 = 0.25 / sqrt(n)
     + n = 3.76 = 4 (rounded to nearest integer)
 
 ### Destructive Testing Gage R&R
 
 #### Destructive Testing GR&R
 
-- When performing a Destructive Testing Gage R&R, one must make every effort to obtain and maintain consistency from one “reference standard sample” to the next
+- When performing a Destructive Testing Gage R&R, one must make every effort to obtain and maintain consistency from one "reference standard sample" to the next
 
 - With sources which deteriorate with age, one will need to chart several reference standards simultaneously
 

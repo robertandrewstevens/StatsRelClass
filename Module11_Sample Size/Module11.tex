@@ -1,0 +1,190 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Module 11: Sample Size},
+  pdfauthor={Robert A. Stevens, robertandrewstevens@gmail.com},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Module 11: Sample Size}
+\author{Robert A. Stevens,
+\href{mailto:robertandrewstevens@gmail.com}{\nolinkurl{robertandrewstevens@gmail.com}}}
+\date{December 8, 2014}
+
+\begin{document}
+\maketitle
+
+\textbf{Typical Six Sigma Phase:} Analyze
+
+\textbf{Six Sigma Green Belt Body of Knowledge Subtopic:}
+
+\begin{itemize}
+\tightlist
+\item
+  Basics
+\end{itemize}
+
+\textbf{Six Sigma Green Belt Body of Knowledge Description:}
+
+\begin{itemize}
+\item
+  Define and distinguish between statistical and practical significance
+  and apply tests for significance level, power, Type I and Type II
+  errors
+\item
+  Determine appropriate sample size for various tests
+\end{itemize}
+
+\section{Homework}\label{homework}
+
+Read \textbf{Textbook} sections listed below.
+
+Review \textbf{Web Links} listed below.
+
+Complete \textbf{Exercises} below.
+
+\subsection{Textbook:}\label{textbook}
+
+17.2 Sample Size: Hypothesis Test of a Mean Criterion for Continuous
+Response Data
+
+17.3 Example 17.1: Sample Size Determination for a Mean Criterion Test
+
+17.6 Example 17.3: Sample Size -- An Alternative Approach
+
+18.2 Sample Size: Hypothesis Test of an Attribute Criterion
+
+18.3 Example 18.1: Sample Size -- a Hypothesis Test of an Attribute
+Criterion
+
+18.4 Confidence Intervals for Attribute Evaluations and Alternative
+Sample Size Considerations
+
+18.5 Reduced Sample Size Testing for Attribute Situations
+
+18.6 Example 18.2: Reduced Sample Size Testing -- Attribute Response
+Situations
+
+19.3 Sample Size: Comparing Means
+
+20.3 Sample Size: Comparing Proportions
+
+29.3 Sample Six Considerations for a Continuous Response Output DOE
+
+D.1 DOE: Sample Size for Mean Factor Effects
+
+\subsection{Web Links:}\label{web-links}
+
+Sample Size Determination
+
+\url{http://home.ubalt.edu/ntsbarsh/Business-stat/opre504.htm\#rssss}
+
+Process Analysis: Sampling Plans
+
+\url{http://www.statsoft.com/textbook/stathome.html}
+
+Power Analysis
+
+\url{http://www.statsoft.com/textbook/stathome.html}
+
+Java applets for power and sample size
+
+\url{http://stat.uiowa.edu/~rlenth/Power/}
+
+\subsection{Exercises:}\label{exercises}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A vendor stated that the mean life of a part you are considering is 10
+  years, and you want to test whether this is true (using an accelerated
+  test, of course, and assuming the part failure times follow a Normal
+  distribution). You decide to test:
+\end{enumerate}
+
+\begin{verbatim}
+H0: Mean = 10 years versus H1: Mean != 10 years
+\end{verbatim}
+
+Based on similar parts, you believe that the standard deviation = 2.5
+years. You would like to have alpha = 0.10 and are willing to accept
+Mean1 = 10 +/- 1.0 years with beta = 0.10. What should ``n'' be?
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  After completing Problem 1, you realize that you do not really care if
+  the part has a mean life greater than 10 years, but you do care if the
+  mean life is less than 10 years. So, you now decide to test:
+\end{enumerate}
+
+\begin{verbatim}
+H0: Mean >= 10 years versus H1: Mean < 10 years
+\end{verbatim}
+
+Just like before, you believe the standard deviation = 2.5 years, you
+would like to have alpha = 0.10, and you are willing to accept Mean1 =
+9.0 years with beta = 0.10. Now what should ``n'' be?
+
+\end{document}

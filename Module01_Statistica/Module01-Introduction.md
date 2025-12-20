@@ -1,19 +1,22 @@
 Module 1: Introduction & Statistica
 ================
 Robert A. Stevens
-2025-11-10
+2025-11-22
 
 **Typical Six Sigma Phase:** Define
 
-**Six Sigma Green Belt Body of Knowledge Subtopic:** Analyze customer
-data.
+**Six Sigma Green Belt Body of Knowledge Subtopic:**
 
-**Six Sigma Green Belt Body of Knowledge Description:** Use graphical,
-statistical, and qualitative tools to analyze customer feedback.
+- Analyze customer data
+
+**Six Sigma Green Belt Body of Knowledge Description:**
+
+- Use graphical, statistical, and qualitative tools to analyze customer
+  feedback
 
 ## Homework
 
-### Textbook:
+### Textbook
 
 Part II S4/IEE Measure Phase from DMAIC \[pages 65-70\]
 
@@ -32,7 +35,7 @@ Part V S4/IEE Control Phase from DMAIC and Application Examples \[pages
 
 5.22 Example 5.3: Improving a Service Process
 
-### Web Links:
+### Web Links
 
 Towards Statistical Thinking for Decision Making
 
@@ -51,7 +54,7 @@ paste into browser)
 
 <http://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0001et&topic_id=1&topic=Ask%20E%2eT%2e>
 
-### Problems:
+### Problems
 
 Import each tab from “Solder_Skip_Experiments.xls” to Statistica and
 save as separate files using the tab name in Excel. Compare and contrast

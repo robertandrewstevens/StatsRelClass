@@ -1,7 +1,7 @@
 Module 4: Statistical Process Control (SPC)
 ================
 Robert A. Stevens
-2025-11-10
+2025-11-22
 
 **Typical Six Sigma Phase:** Control
 
@@ -31,21 +31,20 @@ Robert A. Stevens
 
 ## Homework
 
-Read **Textbook** sections listed below.
+Read **Textbook** sections.
 
-Review **Web Links** listed below.
+Review **Web Links**.
+
+Complete **Exercises**.
 
 Read handout “Understanding Variation: The Key to Managing Chaos”.
 
-Review **Statistical Process Control (SPC) Notes** after **Exercises**
-below.
+Review **Statistical Process Control (SPC) Notes**.
 
 Read “Which Control Chart Should I Use?” from *Six Sigma Forum
 Magazine*, May 2006, pages 26-31.
 
-Complete **Exercises** below.
-
-### Textbook:
+### Textbook
 
 3.3 Common Causes versus Special Causes and Chronic versus Sporadic
 Problems
@@ -104,7 +103,7 @@ to Traditional X-bar and R Charting
 
 10.28 Notes on the Shewhart Control Chart
 
-### Web Links:
+### Web Links
 
 Quality Control Charts
 
@@ -150,14 +149,13 @@ value being 100 ohms, with a specification of +/- 2 ohms. The data is
 provided in “Module04_SPC.xls” tab “Electrical Resistor Data”.
 
 - Make a control chart treating the four measurements as a rational
-  subgroup (n = 4). Is the process in control? Is there any reason to be
-  concerned about this process?
-
-- Now make control charts for each of the four “subgroups” individually.
-  Are these in control?
-
-- Compare the control charts for each “subgroup” of data. What do you
-  observe?
+  subgroup (n = 4)
+  - Is the process in control?
+  - Is there any reason to be concerned about this process?
+- Now make control charts for each of the four “subgroups” individually
+  - Are these in control?
+- Compare the control charts for each “subgroup” of data
+  - What do you observe?
 
 ## Statistical Process Control (SPC) Notes
 

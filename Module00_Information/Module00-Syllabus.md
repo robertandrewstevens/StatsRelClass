@@ -1,7 +1,7 @@
 Statistics and Reliability Course Syllabus
 ================
 Robert A. Stevens
-2025-11-10
+2025-11-22
 
 *The real voyage of discovery consists not in seeking new landscapes,
 but in having new eyes.* - Marcel Proust
@@ -51,7 +51,7 @@ Statistical Methods* (Second Edition) by Forrest W. Breyfogle III
 Since class time is limited, homework will be assigned to reinforce the
 topics. Homework will consist of readings from the textbook and a few
 additional handouts, web links to explore, and data sets to analyze with
-Statistica, Weibull++ and ALTA.Students are encouraged to collect
+Statistica, Weibull++ and ALTA. Students are encouraged to collect
 real-life work-related data sets for discussion throughout the course.
 
 ## Additional Information

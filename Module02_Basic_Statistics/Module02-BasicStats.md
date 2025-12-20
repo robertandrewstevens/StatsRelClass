@@ -1,7 +1,7 @@
 Module 2: Basic Statistics
 ================
 Robert A. Stevens
-2025-11-10
+2025-11-22
 
 **Typical Six Sigma Phase:** Measure
 
@@ -57,7 +57,7 @@ Robert A. Stevens
 
 ## Homework
 
-### Textbook:
+### Textbook
 
 3.5 Sampling
 
@@ -119,7 +119,7 @@ Rolls of Die
 
 18.1 Attribute Response Situations
 
-### Web Links:
+### Web Links
 
 Descriptive Sampling Data Analysis
 
@@ -137,7 +137,7 @@ Distribution Fitting
 
 <http://www.statsoft.com/textbook/stathome.html>
 
-### Problems:
+### Problems
 
 Read “What You Need to Know about Probability” from *Practical
 Statistical Tools for the Reliability Engineer*, pages 1-6.
@@ -176,7 +176,7 @@ a\. What is the proportion of failures at 4000 hours?
 b\. What is the proportion of survivors at 4000 hours, i.e., its
 reliability?
 
-**Exercise 2-5:** In reliability, it’s problematic to have failures
+**Exercise 2-5:** In reliability, it is problematic to have failures
 occurring at times less than or equal to 0. For the information in
 Exercise 2-4, calculate the fraction of failures that is theoretically
 possible at or below time = 0.

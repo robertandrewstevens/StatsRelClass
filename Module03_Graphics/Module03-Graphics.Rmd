@@ -27,7 +27,7 @@ output: github_document
 
 ## Homework
 
-### Textbook:
+### Textbook
 
 3.6	Simple Graphic Presentations
 
@@ -75,7 +75,7 @@ output: github_document
 
 23.2 Scatter Plot (Dispersion Graph)
 
-### Web Links:
+### Web Links
 
 NIST/SEMATECH e-Handbook of Statistical Methods Chapter 1:  Explore
 
@@ -85,11 +85,11 @@ Graphical Techniques (Selected Topics in Graphical Analytic Techniques)
 
 http://www.statsoft.com/textbook/stathome.html
 
-Tufte's Website:  The Work of Edward Tufte and Graphics Press
+Tufte's Website: The Work of Edward Tufte and Graphics Press
 
 http://www.edwardtufte.com/
 
-### Problems:
+### Problems
 
 Read handout "Statistical Rules of Thumb".
 
@@ -103,7 +103,7 @@ Do additional problems that follow the Notes.
 
 by Edward R. Tufte, *The Visual Display of Quantitative Information* (page 13)
 
-Excellence in statistical graphics consists of complex ideas communicated with clarity, precision, and efficiency.  Graphical displays should
+Excellence in statistical graphics consists of complex ideas communicated with clarity, precision, and efficiency. Graphical displays should:
 
 - show the data
 
@@ -125,13 +125,13 @@ Excellence in statistical graphics consists of complex ideas communicated with c
 
 ![](poster_OrigMinard.gif){width=100%}
 
-Probably the best statistical graphic ever drawn, this map by Charles Joseph Minard portrays the losses suffered by Napoleon's army in the Russian campaign of 1812. Beginning at the Polish-Russian border, the thick band shows the size of the army at each position. The path of Napoleon's retreat from Moscow in the bitterly cold winter is depicted by the dark lower band, which is tied to temperature and time scales.
+Source: http://www.edwardtufte.com/tufte/posters
 
-http://www.edwardtufte.com/tufte/posters
+Probably the best statistical graphic ever drawn, this map by Charles Joseph Minard portrays the losses suffered by Napoleon's army in the Russian campaign of 1812. Beginning at the Polish-Russian border, the thick band shows the size of the army at each position. The path of Napoleon's retreat from Moscow in the bitterly cold winter is depicted by the dark lower band, which is tied to temperature and time scales.
 
 **Pareto Principle:** "The 80/20 Rule means that in anything a few (20 percent) are vital and many (80 percent) are trivial. In Pareto's case it meant 20 percent of the people owned 80 percent of the wealth. In Juran's initial work he identified 20 percent of the defects causing 80 percent of the problems... You can apply the 80/20 Rule to almost anything, from the science of management to the physical world."
 
-http://management.about.com/cs/generalmanagement/a/Pareto081202.htm
+Source: http://management.about.com/cs/generalmanagement/a/Pareto081202.htm
 
 **Multi-vari Studies**
 
@@ -141,7 +141,8 @@ http://management.about.com/cs/generalmanagement/a/Pareto081202.htm
 
 - Helps to reduce a large number of unrelated causes of variation to a family of related causes (positional, cyclical, or temporal)
 
-- Data is collected for a short period of time in a nonrandom fashion and analyzed to determine how the process is running in its natural state - a quick snapshot of the process
+- Data is collected for a short period of time in a nonrandom fashion and analyzed to determine how the process is running in its natural state
+    + a quick snapshot of the process
 
 - Identifies inherent process capabilities and a first look of the process stability over time
 
@@ -162,7 +163,8 @@ http://management.about.com/cs/generalmanagement/a/Pareto081202.htm
 
 **Multi-vari Summary**
 
-- Always study the data in its natural state - non-random fashion
+- Always study the data in its natural state
+    + non-random fashion
 
 - Assess the variation that occurs within a piece, piece-to-piece and time-to-time
 
@@ -184,9 +186,9 @@ Is the Normal distribution appropriate for this data set? [This data was already
 
 2\. **Univariate Graphics:** Create a run chart for the data located in "Module03 Graphics.xls" tab "ICT Yield". Use the Month as the Case Name.
 
-3\. **Bivariate Graphics:** Create a scatter plot for the data located "Module03 Graphics.xls" tab "Table 8-10 Paired Data". This is from Practical Statistical Tools for the Reliability Engineer, page 81.
+3\. **Bivariate Graphics:** Create a scatter plot for the data located "Module03 Graphics.xls" tab "Table 8-10 Paired Data". This is from *Practical Statistical Tools for the Reliability Engineer*, page 81.
 
-4\. **Multivariate Graphics:** The data in "Module02_Basic_Statistics.xls" tab "TAB4-1" contain the weights of 10 silicon wafers measured by 3 operators.  Create a chart which simultaneously shows which wafers have the highest average variation and which operators have the highest average variation.[This data was already processed and analyzed in Module 2 - if you saved it.]
+4\. **Multivariate Graphics:** The data in "Module02_Basic_Statistics.xls" tab "TAB4-1" contain the weights of 10 silicon wafers measured by 3 operators.  Create a chart which simultaneously shows which wafers have the highest average variation and which operators have the highest average variation. [This data was already processed and analyzed in Module 2 - if you saved it.]
 
 5\. **Pareto Charts:** Using the data in tab "Op Interface Switch" in file "Module03 Graphics.xls", make a Pareto chart of the data and determine which project(s) should be initiated to reduce operator interface switch warranty using the Pareto principle.
 
